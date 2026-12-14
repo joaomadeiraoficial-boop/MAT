@@ -74,6 +74,7 @@ MAT/
 
 | Quero… | Leia |
 | --- | --- |
+| Conhecer a proposta, os resultados e os limites da pesquisa | [Perguntas frequentes — Índice Têmporis e MAT](documentacao/PERGUNTAS_FREQUENTES.md) |
 | Entender o método e as fórmulas | [`metodologia/FORMULAS.md`](metodologia/FORMULAS.md) |
 | Ver as 11 rubricas e a escala 1–3 | [`metodologia/RUBRICAS.md`](metodologia/RUBRICAS.md) |
 | Conhecer os modelos de previsão | [`metodologia/MODELOS_DE_PREVISAO.md`](metodologia/MODELOS_DE_PREVISAO.md) |

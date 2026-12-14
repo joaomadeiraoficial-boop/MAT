@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Cite a edição científica e o commit consultado. O código usa MIT. Textos, documentação e imagens usam CC BY-NC-ND 4.0. Consulte LICENSE."
+title: "MAT — Modelagem da Aceleração Tecnológica e Índice Têmporis"
+abstract: >-
+  O MAT reúne um catálogo histórico de marcos tecnológicos, um protocolo de
+  curadoria com 11 rubricas e um índice acumulado ponderado, K(t). O projeto
+  inclui a aplicação web em PHP, a metodologia, os dados de reprodução e os
+  registros de experimentos. O índice é um estoque catalogado e ponderado, não
+  uma medida de toda a inovação mundial. A edição científica documenta a
+  reprodução em 468c9036e730d347e0954761cebcc68229081500 e distingue a
+  avaliação independente proposta dos experimentos executados.
+authors:
+  - family-names: "Madeira Soares Filho"
+    given-names: "João Alberto"
+type: software
+version: "TCC-I-2026.12.13"
+date-released: "2026-12-13"
+license: "MIT"
+repository-code: "https://github.com/joaomadeiraoficial-boop/MAT"
+url: "https://github.com/joaomadeiraoficial-boop/MAT"
+keywords:
+  - história da tecnologia
+  - aceleração tecnológica
+  - curadoria de dados
+  - índice Têmporis
+  - reprodutibilidade
+  - humanidades digitais

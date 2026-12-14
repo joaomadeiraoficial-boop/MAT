@@ -1,0 +1,70 @@
+﻿motor,caso,esperado,obtido,ok
+local,componentes_peso_0,"[4, 0.3333333333333333, 1.1666666666666667, 0.06222222222222222]","[4, 0.3333333333333333, 1.1666666666666667, 0.06222222222222224]",True
+local,componentes_peso_1,"[7, 0.6666666666666666, 1.3333333333333333, 0.43555555555555553]","[7, 0.6666666666666666, 1.3333333333333333, 0.4355555555555555]",True
+local,componentes_peso_2,"[10, 1, 1.5, 1.5]","[10, 1, 1.5, 1.5]",True
+local,componentes_peso_3,"[7, 0.75, 1.3333333333333333, 0.49]","[7, 0.75, 1.3333333333333333, 0.4899999999999999]",True
+local,total,8,8,True
+local,rejeitados,1,1,True
+local,sem_11_notas,1,1,True
+local,sem_data,1,1,True
+local,futuros,1,1,True
+local,elegiveis,4,4,True
+local,k1699,0,0,True
+local,k1700,1.1,1.1,True
+local,k1749,1.1,1.1,True
+local,k1750,1.3,1.3,True
+local,k1800,2.2,2.2,True
+local,invertida,2.2,2.2,True
+local,precisao,1,0.9999999999999062,True
+local,sem_hist,,,True
+local,parcial,,,True
+local,curta_logistico,,,True
+local,curta_gompertz,,,True
+local,curta_impeto,,,True
+local,h0,True,True,True
+local,h201,True,True,True
+local,plano_n,12,12,True
+local,plano_wape,,,True
+local,plano_mae,0,0,True
+local,misto_n,2,2,True
+local,misto_wape,100,100,True
+local,misto_mae,0.5,0.5,True
+local,vazio_n,0,0,True
+local,vazio_wape,,,True
+local,vazio_mae,,,True
+local,erro_na_janela_sem_incremento,1,1,True
+publico,componentes_peso_0,"[4, 0.3333333333333333, 1.1666666666666667, 0.06222222222222222]","[4, 0.3333333333333333, 1.1666666666666667, 0.06222222222222224]",True
+publico,componentes_peso_1,"[7, 0.6666666666666666, 1.3333333333333333, 0.43555555555555553]","[7, 0.6666666666666666, 1.3333333333333333, 0.4355555555555555]",True
+publico,componentes_peso_2,"[10, 1, 1.5, 1.5]","[10, 1, 1.5, 1.5]",True
+publico,componentes_peso_3,"[7, 0.75, 1.3333333333333333, 0.49]","[7, 0.75, 1.3333333333333333, 0.4899999999999999]",True
+publico,total,8,8,True
+publico,rejeitados,1,1,True
+publico,sem_11_notas,1,1,True
+publico,sem_data,1,1,True
+publico,futuros,1,1,True
+publico,elegiveis,4,4,True
+publico,k1699,0,0,True
+publico,k1700,1.1,1.1,True
+publico,k1749,1.1,1.1,True
+publico,k1750,1.3,1.3,True
+publico,k1800,2.2,2.2,True
+publico,invertida,2.2,2.2,True
+publico,precisao,1,0.9999999999999062,True
+publico,sem_hist,,,True
+publico,parcial,3,3,True
+publico,curta_logistico,,,True
+publico,curta_gompertz,,,True
+publico,curta_impeto,,,True
+publico,h0,True,True,True
+publico,h201,True,True,True
+publico,plano_n,12,12,True
+publico,plano_wape,,,True
+publico,plano_mae,0,0,True
+publico,misto_n,2,2,True
+publico,misto_wape,100,100,True
+publico,misto_mae,0.5,0.5,True
+publico,vazio_n,0,0,True
+publico,vazio_wape,,,True
+publico,vazio_mae,,,True
+publico,erro_na_janela_sem_incremento,1,1,True
+ponte local,APE em 12 incrementos zero,indefinido,indefinido,True

@@ -1,0 +1,4 @@
+# Apache 2.4. Bloqueia também cópias de editor e arquivos de ambiente.
+<FilesMatch "(?i)^(?:config\.(?:local|example)\.php.*|\.env(?:\..*)?|credentials\.json|.*\.(?:key|p12|pfx|pem))$">
+    Require all denied
+</FilesMatch>

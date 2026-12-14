@@ -1,0 +1,103 @@
+{
+  "_meta": {
+    "nome": "PROVENIENCIA",
+    "data": "2026-12-13",
+    "finalidade": "Documentar a origem dos dados reduzidos e dos indicadores recuperados, sem publicar registros privados."
+  },
+  "entradas_publicas": [
+    {
+      "arquivo": "reproducao/base_A.json",
+      "sha256": "47fa301738ae5d43569286e6da7af7eaee1bbe34f8c22144dcffb8d87690843b",
+      "uso": "fonte pública da Base A (datas, estados, notas, critérios e analise_historica_json)"
+    },
+    {
+      "arquivo": "reproducao/catalogo_ampliado.json",
+      "sha256": "bdf022c32a0b439f103363bbec6cec50345a0dd08ebdf847cb3fb2125f9fe992",
+      "uso": "fonte pública do catálogo ampliado (datas, estados, notas e critérios); recebeu os booleanos corrigidos"
+    },
+    {
+      "arquivo": "MAT_Refinado_0_1/instalacao/banco/mat_temporis_curadoria.sql.gz",
+      "sha256": "219b369b2b33801054c9507b8405c366ef889085831eefac0e3ff3d8e15f0b96",
+      "uso": "Cópia sanitizada para conferência de estrutura e de indicadores. Opcional para os cálculos."
+    },
+    {
+      "arquivo": "MAT_Refinado_0_1/instalacao/banco/mat_final_curadoria.sql.gz",
+      "sha256": "aa02ffdd5fa2d08e1667374514833b10f7e5c7ff59a77d4b4370d0867a8ac3a9",
+      "uso": "Instalação isolada e conferência. Opcional na execução numérica."
+    },
+    {
+      "arquivo": "MAT_Refinado_0_1/instalacao/banco/mat_final_curadoria_snapshot.sql.gz",
+      "sha256": "cd4a0c90bfd0dd998fd8527f364839fab0be22b66446ce97856514ceac8c8822",
+      "uso": "Instalação isolada e conferência. Opcional na execução numérica."
+    },
+    {
+      "arquivo": "MAT_Refinado_0_1/instalacao/banco/mat_observatorio.sql.gz",
+      "sha256": "737cb8dd26cccf671e6030e2f76f60f666ec7129c74a4cae84c548810042314a",
+      "uso": "Instalação isolada e conferência. Opcional na execução numérica."
+    },
+    {
+      "arquivo": "experimentos/revisao_complementar/dados/paginas_catalogo.csv",
+      "sha256": "b19a7eacfddf133b6c662e4f8479804a9baa99e5abaeefebbec3ea89240c1fdd",
+      "uso": "Reprodução de cobertura e confronto externo. Ver documentacao/COBERTURA.md."
+    },
+    {
+      "arquivo": "experimentos/revisao_complementar/dados/mencoes_paginas.csv",
+      "sha256": "4fc10d21b53cb075801756027a74edabfed543d2e551754ea278b9ce48fd1186",
+      "uso": "Reprodução de cobertura e confronto externo. Ver documentacao/COBERTURA.md."
+    },
+    {
+      "arquivo": "experimentos/revisao_complementar/dados/uspto_1963_2020.csv",
+      "sha256": "b37554c8a231aa850b53db50b49b2be6d0535cebe30d131876a6cd62be49fb5a",
+      "uso": "Reprodução de cobertura e confronto externo. Ver documentacao/COBERTURA.md."
+    }
+  ],
+  "entradas_privadas_nao_publicadas": [
+    {
+      "arquivo": "candidatos.csv (registro histórico de auditoria)",
+      "sha256": "13055f5a790b64c76fb136603af0bb86a98ba159a229e9e0e8734123f3101be2",
+      "uso": "ano computado, peso, estado e notas por identificador; nenhum título ou texto foi copiado"
+    },
+    {
+      "arquivo": "indicadores_B.csv (arquivo privado de conferência)",
+      "sha256": "c13a921bbb73e0c6ee6762b06c5a0d4d42db253599207650d31ffedc149551ff",
+      "uso": "conferência dos booleanos provisorio e sem_evidencia dos 1.292 elegíveis de B"
+    },
+    {
+      "arquivo": "Exportação privada de curadoria de 12/12/2026",
+      "sha256": "2fa33304445e1cf6a2606af7dd29fe9e46996610ce7f1583e0871a3a6771af5f",
+      "uso": "recuperação dos booleanos por id_extracao a partir de analise_historica_json e das situações dos critérios; nenhum texto foi publicado"
+    }
+  ],
+  "regras": {
+    "elegivel": "não rejeitado; 11 notas presentes e válidas; ano calculável; ano <= 2026",
+    "aprovado": "estado_revisao_humana == APROVADO",
+    "homologado": "bit de homologação do registro; zero nas duas bases",
+    "provisorio": "Campo booleano provisorio da exportação, quando presente. Na ausência dele, marcador nota_minima_operacional na análise ou situação PROVISORIA_SEM_EVIDENCIA.",
+    "evidencia_insuficiente": "Campo booleano evidencia_insuficiente da exportação, quando presente. Na ausência dele, SEM_EVIDENCIA na situação ou na justificativa."
+  },
+  "contagens": {
+    "A": {
+      "candidatos": 800,
+      "elegiveis": 667,
+      "aprovados": 543,
+      "provisorios": 556,
+      "evidencia_insuficiente": 265,
+      "homologados": 0
+    },
+    "B": {
+      "candidatos": 1538,
+      "elegiveis": 1292,
+      "aprovados": 1140,
+      "provisorios": 556,
+      "evidencia_insuficiente": 265,
+      "homologados": 0
+    }
+  },
+  "limitacoes": [
+    "Os booleanos de B não foram inferidos das notas.",
+    "Os identificadores MCD são internos do catálogo e não identificam pessoas.",
+    "A correspondência textual com a obra historiográfica não é publicada.",
+    "A reprodução matemática não equivale a validação histórica.",
+    "O texto da versão pública foi reduzido para evitar transcrições. Permanecem as datas, os identificadores, as notas e os estados de curadoria."
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "status": "modelo_vazio_prospectivo",
+  "marco_id": null,
+  "rodada_id": null,
+  "execucao": {
+    "data_iso8601": null,
+    "servico": null,
+    "modelo_retornado": null,
+    "prompt_arquivo": null,
+    "prompt_sha256": null,
+    "parametros": {},
+    "versao_codigo": null
+  },
+  "proposta_ia": {
+    "impacto_difusao": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    },
+    "impacto_magnitude": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    },
+    "impacto_alcance": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    },
+    "impacto_persistencia": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    },
+    "conf_rastreabilidade": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    },
+    "conf_independencia": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    },
+    "conf_datacao": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    },
+    "conf_consistencia": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    },
+    "fund_pervasividade": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    },
+    "fund_aprimoramento": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    },
+    "fund_complementaridade": {
+      "nota": null,
+      "justificativa": null,
+      "fontes": []
+    }
+  },
+  "revisao_humana": {
+    "avaliador_id": null,
+    "data_iso8601": null,
+    "notas": {
+      "impacto_difusao": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      },
+      "impacto_magnitude": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      },
+      "impacto_alcance": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      },
+      "impacto_persistencia": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      },
+      "conf_rastreabilidade": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      },
+      "conf_independencia": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      },
+      "conf_datacao": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      },
+      "conf_consistencia": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      },
+      "fund_pervasividade": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      },
+      "fund_aprimoramento": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      },
+      "fund_complementaridade": {
+        "nota": null,
+        "justificativa_alteracao": null,
+        "fontes_conferidas": []
+      }
+    },
+    "estado": null
+  },
+  "homologacao_independente": null
+}

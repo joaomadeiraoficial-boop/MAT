@@ -1,0 +1,11 @@
+# Dependências dos scripts de pesquisa
+#
+# Os scripts em metodologia/experimentos/scripts/ usam apenas a biblioteca
+# padrão do Python 3 (pathlib, json, csv, sqlite3, re, hashlib, etc.).
+# Não é necessário instalar pacotes externos.
+#
+# Requisitos:
+#   Python >= 3.9
+#
+# A aplicação web tem requisitos próprios (PHP >= 8.0 e MySQL/MariaDB),
+# documentados em MAT_Refinado_0_1/README.md e documentacao/ARQUITETURA.md.

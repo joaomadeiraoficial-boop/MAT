@@ -1,0 +1,17 @@
+.cat-publico { max-width: 1050px; margin: 0 auto; padding-block: 2rem; }
+.cat-publico h1 { font: 400 clamp(1.8rem,4vw,3.2rem)/1.12 var(--serif); margin: .8rem 0; }
+.cat-publico .cat-resumo, .cat-publico form, .cat-publico nav { display: flex; flex-wrap: wrap; align-items: end; gap: 1.2rem; margin-block: 1.5rem; }
+.cat-publico .cat-resumo { padding: 1.2rem; background: var(--deep); color: var(--cream); }
+.cat-resumo div { flex: 1 1 135px; }
+.cat-resumo dt, .cat-publico small { display: block; font: 700 .8rem var(--mono); }
+.cat-resumo dd { margin: 0; font: 2rem var(--serif); }
+.cat-publico input[type=search], .cat-publico select { display: block; width: 100%; margin-top: .3rem; padding: .6rem; background: var(--cream); color: var(--ink); border: 1px solid var(--sage); }
+.cat-publico input[type=checkbox] { width: auto; }
+.cat-publico label { max-width: 100%; }
+.cat-publico details { border-top: 1px solid var(--line); padding: .8rem 0; }
+.cat-publico summary { cursor: pointer; font: 1.2rem var(--serif); overflow-wrap: anywhere; }
+.cat-publico small { display: inline-block; margin-right: .7rem; color: #715139; }
+.cat-publico .cat-notas { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: .8rem 1.6rem; }
+.cat-notas div { display: flex; justify-content: space-between; gap: .5rem; }
+.cat-notas dd { margin: 0; font-weight: bold; }
+.cat-publico nav a { text-decoration: underline; font-weight: bold; }

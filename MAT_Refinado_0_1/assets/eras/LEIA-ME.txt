@@ -1,0 +1,22 @@
+IMAGENS DO ATLAS - GUIA DE NOMES
+================================
+
+ERAS (faixa no topo do cartao e no painel de detalhes)
+Pasta: assets/eras/
+  prehistoria, antiguidade, medieval, moderna, industrial, digital, contemporanea
+
+SUB-PERIODOS (miniatura na lista + faixa nos detalhes)
+Pasta: assets/eras/
+Nome: <era>__<sub>   (dois underscores)
+Ex.: medieval__baixa_idade_media, industrial__guerras_mundiais
+
+PONTOS DE INFLEXAO
+Pasta: assets/inflexoes/  (9 arquivos)
+
+Formatos aceitos: jpg, jpeg, png, webp, avif.
+Item sem arquivo fica com o fundo padrao - nada quebra.
+Ordem de prioridade: jpg, jpeg, png, webp, avif.
+
+As imagens desta versao estao em WebP (qualidade 82), cerca de 10x menores
+que os PNG originais. Para trocar uma imagem, mantenha o mesmo nome-base
+(ex.: industrial__primeira_revolucao.webp).

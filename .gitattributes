@@ -1,0 +1,71 @@
+# Manter os bytes conferidos nos manifestos da distribuição científica.
+# Padronizar o checkout dos textos LF, inclusive com core.autocrlf=true.
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/LICENSE text eol=lf
+/README.md text eol=lf
+/README_ADICOES_REVISAO.md text eol=lf
+/MANIFESTO*_SHA256.txt text eol=lf
+/documentacao/*.md text eol=lf
+/documentacao/validacao/*.md text eol=lf
+/metodologia/*.md text eol=lf
+/prompts/*.md text eol=lf
+/prompts/modelo_registro_avaliacao.json text eol=lf
+/reproducao/*.md text eol=lf
+/reproducao/*.json text eol=lf
+/MAT_Refinado_0_1/app/CuradoriaDatacao.php text eol=lf
+/MAT_Refinado_0_1/app/CuradoriaRodadas.php text eol=lf
+/MAT_Refinado_0_1/app/TemporisFinal.php text eol=lf
+/experimentos/revisao_complementar/** text=auto eol=lf
+
+# Originais com CRLF ou finais mistos. Conservar a representação identificada pelo SHA-256.
+/documentacao/validacao/FORMULARIO_AVALIADORES.csv -text !eol whitespace=cr-at-eol
+/experimentos/revisao_complementar/dados/PROVENIENCIA.json -text !eol whitespace=cr-at-eol
+/experimentos/revisao_complementar/resultados/confiabilidade.csv -text !eol whitespace=cr-at-eol
+/experimentos/revisao_complementar/resultados/perturbacoes.csv -text !eol whitespace=cr-at-eol
+/experimentos/revisao_complementar/resultados/sensibilidade_duplicacoes.csv -text !eol whitespace=cr-at-eol
+/experimentos/revisao_complementar/scripts/reproduzir_commit.php -text !eol whitespace=cr-at-eol
+# Documentação, instalador e bancos do pacote de reprodução
+/CITATION.cff text eol=lf
+/MAT_Refinado_0_1/instalacao/banco/*.gz binary
+/MAT_Refinado_0_1/instalacao/banco/*.md text eol=lf
+/MAT_Refinado_0_1/instalacao/*.zip binary
+/MAT_Refinado_0_1/instalacao/temporis_final_snapshot.json text eol=lf
+/MAT_Refinado_0_1/tests/test_previsoes_50_anos_snapshot.php text eol=lf
+/MAT_Refinado_0_1/README.md text eol=lf
+/metodologia/experimentos/README.md text eol=lf
+/metodologia/experimentos/resultados/README.md text eol=lf
+/MAT_Refinado_0_1/cli/criar_admin.php text eol=lf
+/MAT_Refinado_0_1/docs/INTEGRACAO_MAT_PROJ_NAVEGACAO.md text eol=lf
+/MAT_Refinado_0_1/docs/guias/COMO_INSTALAR_MAT_INTEGRADO.md text eol=lf
+/MAT_Refinado_0_1/docs/historico/README_Observatorio_v6_2_1.md text eol=lf
+/MAT_Refinado_0_1/docs/notas/CORRECAO_METODO_PRINCIPAL.md text eol=lf
+/MAT_Refinado_0_1/mat_proj/README.md text eol=lf
+/MAT_Refinado_0_1/ops/LEIA-ME.md text eol=lf
+/MAT_Refinado_0_1/views/login.php text eol=lf
+/metodologia/experimentos/scripts/*.py text eol=lf
+/metodologia/experimentos/scripts/README.md text eol=lf
+/MAT_Refinado_0_1/docs/INDICE.md text eol=lf
+
+# Instalação local, consulta pública e configurações sem segredos
+/MAT_Refinado_0_1/.gitignore text eol=lf
+/MAT_Refinado_0_1/.htaccess text eol=lf
+/MAT_Refinado_0_1/app/AssistenteCientifico.php text eol=lf
+/MAT_Refinado_0_1/app/CatalogoPublico.php text eol=lf
+/MAT_Refinado_0_1/app/GeminiMAT.php text eol=lf
+/MAT_Refinado_0_1/app/PontuacaoAcervoIA.php text eol=lf
+/MAT_Refinado_0_1/app/TriagemLoteReal.php text eol=lf
+/MAT_Refinado_0_1/app/bootstrap.php text eol=lf
+/MAT_Refinado_0_1/app/database.php text eol=lf
+/MAT_Refinado_0_1/assets/catalogo-publico.css text eol=lf
+/MAT_Refinado_0_1/assistente_ia.php text eol=lf
+/MAT_Refinado_0_1/cli/laboratorio_cientifico.php text eol=lf
+/MAT_Refinado_0_1/cli/normalizar_candidatos.php text eol=lf
+/MAT_Refinado_0_1/cli/triagem_ia_piloto.php text eol=lf
+/MAT_Refinado_0_1/config.example.php text eol=lf
+/MAT_Refinado_0_1/fila_pontuacao.php text eol=lf
+/MAT_Refinado_0_1/index.php text eol=lf
+/MAT_Refinado_0_1/tests/test_instalacao_offline.php text eol=lf
+/MAT_Refinado_0_1/views/catalogo.php text eol=lf
+/MAT_Refinado_0_1/views/header.php text eol=lf
+/MAT_Refinado_0_1/views/observatorio.php text eol=lf

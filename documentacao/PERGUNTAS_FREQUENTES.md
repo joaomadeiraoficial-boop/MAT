@@ -164,11 +164,13 @@ A documentação prospectiva define informações a preservar em novas avaliaç�
 
 ### 4.3. Houve avaliação independente das notas? Foi medida a concordância entre IA e pesquisador?
 
-Nenhum registro das bases A e B estava homologado. A avaliação independente permanece futura; está previsto um piloto de 40 marcos, dois avaliadores e análise de concordância ordinal pelo alfa de Krippendorff, com meta prospectiva de 0,80 por rubrica.
+Nenhum registro das bases A e B estava homologado. A avaliação independente permanece futura. Está previsto um piloto de 40 marcos, dois avaliadores e análise de concordância ordinal pelo alfa de Krippendorff, com meta prospectiva de 0,80 por rubrica.
 
-Quanto à concordância entre IA e pesquisador, foram examinados 2.484 pares de campos comparáveis, dos quais 43 diferiam. Não foi possível autenticar a autoria das propostas e revisões necessárias para interpretar essas diferenças como alterações humanas ou calcular o kappa ponderado. Essa é a situação documentada na revisão atual, não uma medida de concordância.
+Em 12/11/2026, antes das aprovações humanas de 15/11, já havia 43 divergências em 2.484 pares de campos de 290 marcos. Todas constavam do refinamento de R3 para R4. Assim, **1,73% é a proporção de divergências entre campos históricos**. Esse valor não indica quantas notas o pesquisador alterou.
 
-**Leia também:** [Protocolo de validação](validacao/PROTOCOLO.md) · [Rastreabilidade da IA](../prompts/RASTREABILIDADE_IA.md).
+As 290 aprovações registram decisões sobre fichas inteiras. Mesmo com as propostas parciais recuperadas, não foi possível vincular uma nota original de IA a uma revisão ou confirmação humana da mesma rubrica. Por isso, não é possível calcular o kappa ponderado entre IA e pesquisador com esses registros.
+
+**Leia também:** [Divergências por rubrica](REVISAO_CIENTIFICA.md#divergências-por-rubrica) · [Rastreabilidade da IA](../prompts/RASTREABILIDADE_IA.md) · [Protocolo de validação](validacao/PROTOCOLO.md).
 
 ---
 

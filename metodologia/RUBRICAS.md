@@ -54,6 +54,12 @@ Antes de uma validação independente, fixar critérios para região, grupo de u
 
 Recomenda-se apresentar aos avaliadores o mesmo material, sem acesso às notas anteriores. Conservar as duas avaliações antes de eventual adjudicação, a justificativa, as divergências e os campos ausentes. Ver [protocolo de validação futura](../documentacao/VALIDACAO_FUTURA.md).
 
+### Proposta de investigação de uma escala de 0 a 100
+
+No contexto exploratório do TCC I, adotou-se a escala de 1 a 3 para distinguir três níveis de evidência ou de contribuição em cada rubrica. Uma escala de 0 a 100 para as onze rubricas poderia diferenciar acontecimentos que hoje recebem a mesma nota. Mais divisões, por si sós, não aumentam a precisão histórica.
+
+Antes de adotar essa escala, seria preciso definir critérios mais rigorosos para distinguir pontuações próximas, testar a concordância entre avaliadores independentes, recalibrar as fórmulas e analisar a sensibilidade dos pesos e da série às novas notas. A proposta preserva as notas históricas e as equações vigentes.
+
 ## Referências conceituais
 
 - McClellan III, James E.; Dorn, Harold. *Science and Technology in World History: An Introduction*, 2ª ed., 2006.

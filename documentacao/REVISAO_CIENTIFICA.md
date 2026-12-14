@@ -2,6 +2,14 @@
 
 O índice acumula contribuições de acontecimentos catalogados. O MAT organiza a curadoria e executa os cálculos. Os recortes de 07/11 e 12/12/2026 são fases do mesmo levantamento. A seleção exploratória de 54 acontecimentos antecedeu a formulação do índice.
 
+## O que os estudos medem e por que divergem
+
+[Theodore Modis (2002)](https://doi.org/10.1016/S0040-1625%2801%2900172-X) usou marcos históricos para estudar a evolução da complexidade. Ao comparar ajustes exponenciais e logísticos, considerou a possibilidade de desaceleração. [Ray Kurzweil (2001)](https://www.writingsbyraykurzweil.com/the-law-of-accelerating-returns) propôs, em seu ensaio sobre retornos acelerados, que o acúmulo de capacidades tecnológicas favorece trajetórias exponenciais.
+
+[Jonathan Huebner (2005)](https://doi.org/10.1016/j.techfore.2005.01.003) investigou uma possível queda da taxa de inovação a partir de acontecimentos científicos e tecnológicos e de patentes dos Estados Unidos. [John Smart (2005)](https://doi.org/10.1016/j.techfore.2005.07.001) questionou a seleção dos acontecimentos, os indicadores de patentes e a conclusão de declínio. Para o MAT, essa divergência torna especialmente relevante examinar como a cobertura do catálogo afeta as taxas.
+
+Gordon Moore (1965) acompanhou o número de componentes em circuitos integrados. [Nagy e colaboradores (2013)](https://doi.org/10.1371/journal.pone.0052669) compararam modelos de evolução dos custos de diferentes tecnologias. [Farmer e Lafond (2016)](https://doi.org/10.1016/j.respol.2015.11.001) investigaram a previsibilidade dessas trajetórias e a incerteza em diferentes horizontes. Um setor pode apresentar ganhos rápidos de desempenho mesmo quando cai a frequência de marcos em um levantamento histórico. As diferenças de objeto, indicador e período limitam a comparação direta e impedem deduzir uma curva universal para o Índice Têmporis.
+
 ## Hipótese metodológica e avaliação futura
 
 A hipótese principal é que uma referência historiográfica comum pode reduzir a dependência das convicções individuais ao selecionar acontecimentos. O [protocolo para o TCC II](validacao/PROTOCOLO.md) compara seleções com e sem a obra inicial. Prevê ganhos conjuntos de Jaccard e sustentação documental, com controle de perdas históricas. Uma maior coincidência também pode refletir omissões compartilhadas. A hipótese de aceleração trata da evolução das taxas do índice e requer outra análise.
@@ -37,4 +45,4 @@ Os 800 identificadores comuns conservaram as datas, notas, pesos e elegibilidade
 
 ## Reprodução e arquivamento
 
-O [registro de versões e arquivamento](../reproducao/VERSOES.md) identifica a edição científica, o ambiente e o escopo das licenças. A [verificação anterior à revisão documental](../experimentos/revisao_complementar/VERIFICACAO_PUBLICA.md) corresponde à execução pública de referência em [468c9036](https://github.com/joaomadeiraoficial-boop/MAT/commit/468c9036e730d347e0954761cebcc68229081500), com 178 controles sem falha. A presente consolidação não repete os experimentos. Para citar, usar os [metadados](../CITATION.cff), o identificador completo do commit que forneceu os arquivos e o [manifesto de publicação](../MANIFESTO_PUBLICACAO_SHA256.txt). O DOI permanece pendente de depósito autorizado.
+A [distribuição científica sanitizada](https://github.com/joaomadeiraoficial-boop/MAT/tree/8b46427ec2484c1e7e93169f08e1b82bce9268fe) reúne os arquivos usados no [roteiro de reprodução](../reproducao/INSTRUCOES.md). Os 178 controles sem falha pertencem à [execução anterior à consolidação](../experimentos/revisao_complementar/VERIFICACAO_PUBLICA.md). Na publicação, conferiu-se a integridade dos arquivos sem repetir os experimentos. Para citar, consulte os [metadados](../CITATION.cff) e o [registro de versões](../reproducao/VERSOES.md) e informe o commit efetivamente utilizado. Confira o [manifesto de publicação](../MANIFESTO_PUBLICACAO_SHA256.txt) da mesma versão. O DOI permanece pendente de depósito autorizado.

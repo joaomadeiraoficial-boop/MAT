@@ -19,6 +19,10 @@ A parte IV reúne 37,3% das páginas dessas partes e 57,7% das referências de A
 
 Há 50 elegíveis em A e 120 em B sem página da obra indicada. Em B, há ainda 37 acontecimentos datados após 2006 com indicação de página, 34 deles na parte IV. Nesses casos a obra pode contextualizar um assunto, mas a comprovação do acontecimento depende de outra fonte. O [relatório de triangulação](TRIANGULACAO.md) examina o caso LIGO. Indicar uma página é diferente de comprovar uma data ou autenticar uma nota.
 
+### Ampliação das fontes
+
+Em futuras versões, o levantamento poderá incorporar outras obras historiográficas e fontes independentes. As lacunas por região, período e tema orientarão a escolha das obras. Para distinguir maior diversidade de simples repetição, convém registrar a origem de cada contribuição e separar acontecimentos novos de confirmações de episódios já catalogados.
+
 ### Densidade nas eras do MAT
 
 O [Atlas do MAT](../MAT_Refinado_0_1/app/AtlasReais.php) organiza os acontecimentos em sete eras para facilitar sua localização, identificação e consulta. A divisão também permite descrever onde o catálogo concentra registros. Atribuir uma era a uma ficha não determina sua elegibilidade, suas onze notas, seu peso ou sua contribuição ao acumulado K(t). Nas [equações do índice](../metodologia/FORMULAS.md), é o ano utilizado no cálculo que posiciona o evento no tempo. Mudar apenas os limites de navegação redistribui as contagens por era e mantém a série anual se datas, notas e critérios permanecerem iguais.
@@ -38,6 +42,8 @@ As sete faixas de `app/AtlasReais.php` foram preservadas para comparabilidade in
 | 2000–2026 | 61 / 136 | 2,259 / 5,037 | 11 / 76 | 9 / 32 |
 
 As datas de transição do MAT são convenções de navegação. A obra combina geografia e tema, de modo que equiparar diretamente suas quatro partes às sete eras atribuiria cronologias que o sumário não estabelece. As páginas citadas por era medem a dispersão das referências efetivamente selecionadas. Para estimar a presença de cada intervalo com um denominador que não dependa da seleção do catálogo, foi feita outra contagem a seguir.
+
+A documentação disponível não estabelece uma justificativa historiográfica para cada ano de transição. Uma revisão futura poderá confrontar as sete faixas de consulta com periodizações próprias de diferentes regiões e atividades. Qualquer mudança deverá explicitar as fontes e os critérios dos novos cortes e preservar a correspondência com as faixas atuais.
 
 ## 2. Extensão aproximada dos dois intervalos centrais
 

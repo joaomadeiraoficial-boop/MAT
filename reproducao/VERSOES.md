@@ -66,7 +66,9 @@ A comparação detalhada entre a Base A e o catálogo ampliado (B) está em
 
 ## 6. Edição científica TCC-I-2026.12.13
 
-A edição de arquivamento identifica o pacote de pesquisa. A aplicação permanece na versão de curadoria 0.1.3. A referência computacional é o [commit 468c9036e730d347e0954761cebcc68229081500](https://github.com/joaomadeiraoficial-boop/MAT/commit/468c9036e730d347e0954761cebcc68229081500) da branch `feature/mat-refinado-0-1`. O identificador da revisão documental que fornece os arquivos do ZIP consta no comentário do arquivo compactado. Os dois identificadores têm funções distintas.
+A edição de arquivamento identifica o pacote de pesquisa. A aplicação permanece na versão de curadoria 0.1.3. A [execução de referência](../experimentos/revisao_complementar/VERIFICACAO_PUBLICA.md) precedeu a consolidação documental e a publicação do histórico limpo. O comentário do ZIP original identifica a revisão que forneceu os arquivos daquela edição.
+
+Para reproduzir a distribuição científica sanitizada citada no artigo, selecione o commit [`8b46427ec2484c1e7e93169f08e1b82bce9268fe`](https://github.com/joaomadeiraoficial-boop/MAT/tree/8b46427ec2484c1e7e93169f08e1b82bce9268fe) e siga as [instruções](INSTRUCOES.md) na raiz. Registre `git rev-parse HEAD` e confira os manifestos da versão escolhida. A conferência dessa distribuição abrangeu os arquivos e suas somas de integridade, sem nova execução dos ensaios históricos.
 
 **Conteúdo.** O pacote reúne os arquivos públicos da revisão documental, exceto o artigo em revisão. Inclui código, metodologia, protocolos, formulários vazios, as exportações de A e B, quatro bancos sanitizados, resultados, instruções e manifestos. Ficam fora os objetos e o histórico do Git, versões antigas dos bancos, configurações locais, dados privados, a obra de referência e as saídas temporárias. Não usar um clone completo ou o estado da branch principal como pacote de depósito.
 
@@ -92,7 +94,7 @@ python experimentos/revisao_complementar/scripts/conferencia_final.py
 | Tipo, versão e idioma | Software de pesquisa com dados e documentação complementar · TCC-I-2026.12.13 · português |
 | Descrição | Implementação do Índice Têmporis e materiais para reproduzir a comparação de duas etapas do mesmo catálogo histórico. Inclui critérios de curadoria, análises de sensibilidade, previsões retrospectivas, limites de reprodução e proposta de validação independente. |
 | Palavras-chave | história da tecnologia, Índice Têmporis, curadoria de dados, reprodutibilidade, humanidades digitais |
-| Identificadores relacionados | [Repositório](https://github.com/joaomadeiraoficial-boop/MAT), commit de referência acima e URL imutável do commit indicado no ZIP. Usar a data efetiva de publicação no depósito. |
+| Identificadores relacionados | [Repositório](https://github.com/joaomadeiraoficial-boop/MAT), URL permanente da distribuição sanitizada e identificador da revisão que forneceu o ZIP a depositar. Usar a data efetiva de publicação no depósito. |
 | Licenças | MIT para o código, incluindo scripts e SQL. CC BY-NC-ND 4.0 para textos, documentação e imagens. Manter os avisos de [LICENSE](../LICENSE) e a atribuição de terceiros. Não conceder direitos adicionais sobre as fontes citadas. |
 | Citação | [CITATION.cff](../CITATION.cff) fornece autoria, versão e descrição. Não presumir ORCID, afiliação, financiamento ou DOI. |
 

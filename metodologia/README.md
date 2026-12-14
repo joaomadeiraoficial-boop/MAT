@@ -7,6 +7,8 @@ está em [`../documentacao/`](../documentacao/ARQUITETURA.md).
 | Documento | Conteúdo |
 | --- | --- |
 | [`RUBRICAS.md`](RUBRICAS.md) | Manual das 11 rubricas, escala 1–3 e registro de evidências |
+| [`ORIGEM_DAS_RUBRICAS.md`](ORIGEM_DAS_RUBRICAS.md) | Inspiração historiográfica e escolhas autorais das onze rubricas |
+| [`MANUAL_OPERACIONAL_RUBRICAS.md`](MANUAL_OPERACIONAL_RUBRICAS.md) | Critérios propostos para o piloto de avaliação independente |
 | [`FORMULAS.md`](FORMULAS.md) | Formulação matemática do peso, de `K(t)`, velocidades e sensibilidades |
 | [`MODELOS_DE_PREVISAO.md`](MODELOS_DE_PREVISAO.md) | Os 11 modelos, backtesting, APE/WAPE/MAE/Bias |
 | [`CRITERIOS_DE_ACEITACAO.md`](CRITERIOS_DE_ACEITACAO.md) | Escopo, seis critérios de conferência e elegibilidade computacional |

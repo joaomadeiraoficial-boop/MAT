@@ -12,7 +12,7 @@ Não substitui o esquema do MySQL nem autoriza tratar os dados como homologados.
 | Arquivo | Papel | Candidatos | Critérios | Observação |
 | --- | --- | ---: | ---: | --- |
 | [`base_A.json`](base_A.json) | snapshot histórico de 07/11/2026 | 800 | 8.800 | inclui textos de títulos, fontes e justificativas |
-| [`catalogo_ampliado.json`](catalogo_ampliado.json) | catálogo de trabalho de 12/12/2026 | 1.538 | 16.918 | exportação enxuta; recebeu os cinco booleanos corrigidos |
+| [`catalogo_ampliado.json`](catalogo_ampliado.json) | catálogo de trabalho de 12/12/2026 | 1.538 | 16.918 | exportação enxuta; quatro booleanos acrescentados e `homologado` conferido |
 | [`../experimentos/revisao_complementar/dados/base_a.json`](../experimentos/revisao_complementar/dados/base_a.json) | dados reduzidos de A | 800 | — | somente números, estados e notas |
 | [`../experimentos/revisao_complementar/dados/base_b.json`](../experimentos/revisao_complementar/dados/base_b.json) | dados reduzidos de B | 1.538 | — | somente números, estados e notas |
 | [`../experimentos/revisao_complementar/dados/PROVENIENCIA.json`](../experimentos/revisao_complementar/dados/PROVENIENCIA.json) | origem e regras | — | — | hashes e contagens |
@@ -82,7 +82,7 @@ permite** recalcular `provisorio` nem `evidencia_insuficiente` de B.
 
 ### 3.1 Correção de 13/12/2026
 
-Foram acrescentados a cada candidato:
+A correção acrescentou quatro campos booleanos a cada candidato. O campo `homologado` já existia como inteiro 0/1 e foi conferido.
 
 | Campo | Tipo | Regra |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ Foram acrescentados a cada candidato:
 | `evidencia_insuficiente` | booleano | critério com `situacao == "SEM_EVIDENCIA"` **ou** `SEM_EVIDENCIA` na justificativa |
 | `aprovado` | booleano | `estado_revisao_humana == "APROVADO"` |
 | `elegivel` | booleano | não rejeitado, 11 notas válidas, ano calculável e ano ≤ 2026 |
-| `homologado` | 0/1 | conferido; permanece zero |
+| `homologado` | 0/1 | já existente e conferido, permanece zero |
 
 Os dois primeiros foram recuperados **por identificador** de uma exportação
 histórica privada de 12/12/2026, não inferidos das notas. A decisão e as

@@ -83,3 +83,9 @@ A reprodução é matemática, não validação histórica. O ajuste de Gompertz
 selecionou a maior assíntota da grade nas 13 origens distintas de B, o que
 limita a interpretação de um teto histórico. Ver
 [`VERIFICACAO_PUBLICA.md`](../experimentos/revisao_complementar/VERIFICACAO_PUBLICA.md).
+
+## 7. Comparações futuras
+
+À medida que o catálogo crescer, pretende-se comparar os modelos atuais com métodos alternativos. Em cada rodada, todos os modelos deverão usar a mesma versão dos dados, a mesma variável-alvo e os mesmos cortes e horizontes. Para cada horizonte, convém registrar as previsões ausentes e comparar os erros nos cortes comuns aos modelos.
+
+O MAE mede a magnitude do erro na unidade do alvo e o viés indica a direção média dos desvios. O WAPE exige soma positiva dos incrementos observados e requer cautela em séries não estacionárias. Outra possibilidade é investigar as métricas MASE e RMSSE, discutidas por [Hyndman (2025)](https://robjhyndman.com/hyndsight/wape.html). Para ambas, é preciso definir previamente a previsão de referência, dispor de histórico suficiente e calcular a escala com os erros dessa referência apenas no período de treino. Se o denominador for zero, a métrica fica indefinida. O MASE usa erros absolutos e o RMSSE dá maior peso a desvios grandes. Um indicador isolado não estabelece superioridade universal.

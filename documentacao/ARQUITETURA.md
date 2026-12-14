@@ -48,7 +48,7 @@ A interface exibida na defesa é uma versão do sistema em desenvolvimento. A in
 
 ## Isolamento da reprodução
 
-O complemento público utiliza uma cópia de três classes PHP do commit identificado e CSVs reduzidos. Não precisa de MySQL, credenciais, servidor web, serviço de IA ou livro. Não executa alterações no banco original. O pacote de experimentos não é uma instalação completa do MAT. As instruções de instalação da aplicação devem permanecer no README existente do projeto; não se presume que a versão atual possua a mesma configuração local do pacote de reprodução.
+O pacote de reprodução usa três classes PHP da aplicação. Os scripts leem as exportações públicas e os dados numéricos reduzidos em JSON, além de tabelas de apoio em CSV. Os CSVs de resultados servem de referência para conferir a reexecução. Não precisa de MySQL, credenciais, servidor web, serviço de IA ou livro. Não executa alterações no banco original. O pacote de experimentos não é uma instalação completa do MAT. As instruções de instalação da aplicação devem permanecer no README existente do projeto; não se presume que a versão atual possua a mesma configuração local do pacote de reprodução.
 
 ## Mapa do repositório local
 
@@ -60,6 +60,7 @@ MAT/
 ├── prompts/              protocolos de extração (Gemini) e avaliação (ChatGPT)
 ├── metodologia/          rubricas, fórmulas, modelos, critérios e experimentos
 ├── reproducao/           base_A.json, catálogo ampliado e versões
+├── experimentos/         revisão complementar, scripts, dados JSON e tabelas CSV
 ├── documentacao/         arquitetura, banco, cobertura e validação
 └── imagens/              referência das imagens do site
 ```
